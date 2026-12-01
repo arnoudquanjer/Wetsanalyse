@@ -213,3 +213,14 @@ De bronregisters en gegevensservice blijven los van de gebruikersinterface.
 Detailbundels zijn ongefilterd, met behoud van het bewijs buiten een centrale
 selectie. Collectie- en poolhashes worden gecontroleerd; claimwaarden van andere
 subjecten worden niet uitgevouwen. Er worden geen analysebestanden geschreven.
+
+
+Oorspronkelijke modelweergaven worden apart als hashgebonden JSON gepubliceerd in
+`publications/model-scenes-v1`. De API biedt `model-views` (catalogus of één view)
+en `model-records` (exact modelonderdeel). Posities, routes en teksten komen uit
+de oorspronkelijke weergaven; ArchiMate-typesymbolen volgen geregistreerde typen.
+BPMN blijft BPMN. De oorspronkelijke analysebundels blijven intact.
+De scènes bevatten uitsluitend veilige tekenprimitieven en lokale markers.
+Herbouw: `scripts/compile_model_scenes.py --vault PAD --data-root PAD --output PAD`
+met optioneel `--export-bindings PAD` voor bestaande gevalideerde exportbindingen.
+De vault is alleen nodig bij herbouw en wordt niet in Docker gemount.
