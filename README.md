@@ -201,3 +201,15 @@ controleert envelophash, uitgepakte inhoudshash en alle afhankelijkheidshashes.
 De volledige exportanalyse wordt niet nogmaals opgeslagen. Reproduceer de
 alleen-lezen vergelijking met `scripts/inspect_flow_binding.py REPORT COMPARISON SELECTED`.
 Zie `checks/suwi-binding-investigation.json` en `checks/suwi-record-preservation.json`.
+
+
+## Alleen-lezen detailbundels
+
+`GET /api/analyses/{stand}/details?id={exact-id}&kind={elements|relations|sources}` levert de bestaande registratie,
+volledige eigen claims en modelbeslissingen, bronrecords, directe relaties,
+leesnamen van gekoppelde elementen en expliciete modelregistraties. Er is geen
+matching op naam, verwisseling van stand of nieuwe inhoudelijke relatie.
+De bronregisters en gegevensservice blijven los van de gebruikersinterface.
+Detailbundels zijn ongefilterd, met behoud van het bewijs buiten een centrale
+selectie. Collectie- en poolhashes worden gecontroleerd; claimwaarden van andere
+subjecten worden niet uitgevouwen. Er worden geen analysebestanden geschreven.
