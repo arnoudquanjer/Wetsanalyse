@@ -1,0 +1,82 @@
+# Wetsanalyse
+
+JSON-gegevens voor de nieuwe lokale Wetsverkenner. Alleen de expliciet gekozen
+peildatumstand per wet wordt opgenomen; zie `selectie.json`.
+
+## Selectie
+
+- Jeugdwet: 1 januari 2027.
+- Wet op de lijkbezorging: 1 januari 2026.
+- Inburgeringswet, Participatiewet, Wet SUWI, Wet gemeentelijke schuldhulpverlening
+  en Wet maatschappelijke ondersteuning 2015: 1 juli 2026.
+
+Oudere versies en de overkoepelende bestuurscontext worden niet overgenomen.
+De oorspronkelijke analyses en skills blijven intact in de bronvault.
+
+## Gegevens en vereenvoudiging
+
+`catalogus.json` verwijst naar de vijf logische JSON-ingangen per wet/stand:
+manifest, analyse, bronnen, documenten en modellen. Alle gedeelde teksten,
+bronverzamelingen, bewijscontext en andere herhaalde waarden worden eenmaal
+opgeslagen onder `pool/`. Collecties en poolindexen zijn begrensd opgesplitst.
+Bronbijlagen blijven beschikbaar als gedeelde tekst of lossless gzip/base64-JSON.
+
+Iedere bestaande claim behoudt zijn eigen ID, onderwerp, veld, waarde, basis,
+bronnen, redenering, onzekerheid en status. Gedeelde tekst is geen gelijkstelling
+van juridische uitspraken. De lezer reconstrueert de logische gegevens; de
+applicatie hoeft de opslagstructuur niet zelf te implementeren.
+
+Herhaalde export-Invoer, oude revisies, tijdelijke herstelkopieën, bouwcontroles,
+native diagramrenders en oude afgeleide veldhashindexen worden niet gekopieerd.
+Unieke notitietekst en modelrecords blijven behouden. JSON-opmaak en objectveldvolgorde
+worden genormaliseerd; alle inhoudelijke waarden en lijstvolgorden blijven gelijk.
+Officiële XLSX-/ZIP-bronbijlagen worden wel behouden; gegenereerde herstel-ZIP's niet.
+Zie `json-omvang-onderzoek.json` en `contracts/MIGRATIEPROFIEL.md` voor de onderbouwing.
+
+## Lezen
+
+Python 3.9+ zonder extra pakketten:
+
+```sh
+python3 -B scripts/read_analysis.py .
+python3 -B scripts/read_analysis.py . --stand jeugdwet-2027-01-01 --collection elements --limit 5
+python3 -B scripts/read_analysis.py . --stand jeugdwet-2027-01-01 --collection concepts --limit 5
+```
+
+## Controleren en opnieuw opbouwen
+
+```sh
+python3 -B scripts/verify_migration.py .
+```
+
+`behoudscontrole.json` bevat de werkelijk uitgevoerde vergelijking, inclusief
+hercontrole van de oorspronkelijke bestanden. `migratie-diagnostiek.json` bevat
+bestaande lacunes, bronafwijkingen en concrete weggelaten paden. Dit is behoud van
+bestaand bewijs, geen nieuwe juridische review of actualiteitsverklaring.
+
+Een nieuwe migratie schrijft naar een nieuwe lege uitvoermap:
+
+```sh
+python3 -B scripts/migrate_legacy.py --vault /absoluut/pad/naar/vault --output /absoluut/pad/naar/nieuw --selection selectie.json
+python3 -B scripts/complete_source_binaries.py /absoluut/pad/naar/nieuw --vault /absoluut/pad/naar/vault
+python3 -B scripts/compact_packs.py /absoluut/pad/naar/nieuw
+python3 -B scripts/verify_migration.py /absoluut/pad/naar/nieuw --source-vault /absoluut/pad/naar/vault --report /absoluut/pad/naar/nieuw/behoudscontrole.json
+```
+
+Gemigreerde gegevens gebruiken het expliciete profiel 3.1 `legacy-preserving-v1`,
+met status draft. Nieuwe analyses gebruiken native contract 3.0. Bestaande
+premissen, bewijsregels of accordering worden tijdens import niet verzonnen.
+
+## Eigen lokale gegevensservice
+
+Deze repository staat los van Wetsverkenner, in de map `../Wetsanalyse` naast het
+applicatieproject. De Docker-image bevat alleen de lezer. Analysegegevens worden
+als afzonderlijke alleen-lezen mounts gekoppeld; de Obsidian-vault wordt niet gemount.
+
+```sh
+docker compose up -d --build
+```
+
+De JSON-service staat op `http://localhost:8083`: `/health`, `/api/analyses` en
+`/api/analyses/{stand_id}/{collection}?offset=0&limit=20`. Dit is de afzonderlijke
+gegevensinvoer; er is nog geen vervangende verkennerfrontend gebouwd.
