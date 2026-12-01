@@ -17,4 +17,15 @@ class ApiTests(unittest.TestCase):
   self.assertEqual(result['stand_id'],'chosen')
   self.assertEqual(result['total'],10)
   self.assertEqual([r['id'] for r in result['records']],['3','4'])
+class DomainSelectionTests(unittest.TestCase):
+ def test_no_activity_reclassification(self):
+  rows=[{'kind':'process','basis':'ontwerpkeuze'},{'kind':'activity','basis':'expliciet'},{'kind':'capability','basis':'impliciet'}]
+  self.assertEqual(page_records(rows,'chosen','elements',0,10,{'kinds':'process,capability'})['records'],[rows[0],rows[2]])
+ def test_summary_retains_basis(self):
+  rows=[{'kind':'process','basis':'ontwerpkeuze'},{'kind':'activity','basis':'expliciet'}]
+  result=page_records(rows,'chosen','elements',0,1,{'_summary':True,'basis':'expliciet'})
+  self.assertEqual(result['total'],1)
+  self.assertEqual(result['kinds'],{'activity':1})
+  self.assertEqual(result['bases'],{'expliciet':1})
+
 if __name__=='__main__':unittest.main()

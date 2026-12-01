@@ -103,3 +103,10 @@ Het eerste inhoudelijke verzoek kan ongeveer een minuut duren; grote
 bewijsclaimzoekopdrachten kunnen langer duren. Dit verandert geen broninhoud.
 
 API-controles: `python3 -B -m unittest discover -s tests -v`.
+
+
+De lees-API ondersteunt ook `kinds` (kommalijst van oorspronkelijke canonieke
+soorten) en `basis` (de geregistreerde elementbronbasis). `summary` levert de
+aantallen per canonieke soort en basis binnen die selectie. Dit ondersteunt de
+vraaggerichte leesroutes van Wetsverkenner zonder modeltypen tot canonieke
+soorten om te zetten of nieuwe juridische relaties af te leiden.
