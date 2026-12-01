@@ -110,3 +110,39 @@ soorten) en `basis` (de geregistreerde elementbronbasis). `summary` levert de
 aantallen per canonieke soort en basis binnen die selectie. Dit ondersteunt de
 vraaggerichte leesroutes van Wetsverkenner zonder modeltypen tot canonieke
 soorten om te zetten of nieuwe juridische relaties af te leiden.
+
+
+## Centrale context-, actor- en instrumentselectie
+
+`GET /api/analyses/{stand_id}/filter-options` ontsluit uitsluitend eigen bewaarde
+registraties: scope-instrumenten, actoren/rollen, het exacte Organisatiecontext.json
+met beoordeling en navigatiegrenzen, bronlabels en de eigen standaardselectie.
+Standaardkeuzes uit de oude verkenner staan compact in scripts/filter_defaults.json,
+met zeven exacte analyse-ID/stand-ID-sleutels. Er zijn geen historische standaliases.
+
+Alleen-lezen collectieverzoeken accepteren een `selection`-JSON-parameter met
+schema_version 1.0, stand_id, revision, context_reach (direct/context) en de drie
+dimensies instruments/actors/contexts. Iedere dimensie heeft mode (all/selected)
+en ids. De server valideert versie, stand en revisie voordat de filtergraaf wordt
+opgebouwd. Binnen een dimensie geldt OF; tussen dimensies EN. Een lege selected-lijst
+is Geen. Onbekende IDs blijven behouden in unavailable_choices, zonder vervanging.
+
+organization_context.py en organization_limits.py zijn byte-identiek overgenomen
+uit de bestaande leeslaag. De adapter central_selection.py leest dezelfde bestaande
+canonieke en ArchiMate-identiteiten, claims en bronrefs. Historische relaties en
+beoordeelde stopregels blijven gerespecteerd. De twee-staps actorrolnavigatie en de
+bestaande eenstapsnormgrondslag voor instrumenten zijn overgenomen; er ontstaat
+geen nieuwe juridische relatie of verantwoordelijkheid. Geen selectie op namen
+zonder een expliciete bronreferentie.
+
+De hashgecontroleerde claimveldprojectie leest IDs, onderwerpen, bronrefs en status
+zonder grote claimwaarden uit te vouwen. Twee filtergrafen worden begrensd in
+geheugen hergebruikt. Een eerste grote stand kan ongeveer een minuut duren.
+De oorspronkelijke analyse-/bron-/pool-/archiefbestanden wijzigen niet.
+
+Elementen en samenvatting delen hun selectie; relaties vereisen twee zichtbare
+eindpunten, claims volgen hun geselecteerde onderwerp. Bronpassages volgen de
+instrumentselectie. Begrippen gebruiken eigen bronrefs en bestaande,
+hashgebonden concept-elementkoppelingen. Modellen, originele documenten en
+analysebrede aandachtspunten/dekking blijven volledig; oorspronkelijke details
+blijven op ID leesbaar met hun volledige bewijs.

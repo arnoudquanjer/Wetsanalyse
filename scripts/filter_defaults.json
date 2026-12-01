@@ -1,0 +1,75 @@
+{
+  "ANA-Inburgeringswet@inburgeringswet-2026-07-01": {
+    "instruments": [
+      "WI2021",
+      "BI2021",
+      "RI2021"
+    ],
+    "contexts": [
+      "ORGCTX-GEMEENTELIJK"
+    ]
+  },
+  "ANA-jw-nieuw-20e4f75a4233@jeugdwet-2027-01-01": {
+    "instruments": [
+      "LAW-jw-nieuw-20e4f75a4233-hoofdwet",
+      "LAW-jw-nieuw-20e4f75a4233-besluit",
+      "LAW-jw-nieuw-20e4f75a4233-regeling"
+    ],
+    "contexts": [
+      "gemeentelijke-bestuurscontext"
+    ]
+  },
+  "ANA-participatiewet-nieuw-cea9a1fd488d@participatiewet-2026-07-01": {
+    "instruments": [
+      "BWBR0015703",
+      "BWBR0020183",
+      "BWBR0015738"
+    ],
+    "contexts": [
+      "gemeentelijke-bestuurscontext"
+    ]
+  },
+  "ANA-suwi-20260701@suwi-2026-07-01": {
+    "instruments": [
+      "SUWI",
+      "BESLUITSUWI",
+      "REGELINGSUWI"
+    ],
+    "contexts": [
+      "gemeentelijke-bestuurscontext"
+    ]
+  },
+  "ANA-wgs-nieuw-20260701@schuldhulpverlening-2026-07-01": {
+    "instruments": [
+      "LAW-wgs-bwbr0031331",
+      "LAW-wgs-bwbr0043850",
+      "LAW-wgs-bwbr0039314",
+      "LAW-wgs-bwbr0045801"
+    ],
+    "contexts": [
+      "gemeentelijke-bestuurscontext"
+    ]
+  },
+  "ANA-wmo-2026-07-01@wmo-2026-07-01": {
+    "instruments": [
+      "BWBR0035362",
+      "BWBR0035733",
+      "BWBR0036096"
+    ],
+    "contexts": [
+      "gemeentelijke-organen"
+    ]
+  },
+  "ANA-WLB-NIEUW-20260101@wlb-begrippen-20261021": {
+    "instruments": [
+      "BWBR0005009",
+      "BWBR0009080",
+      "BWBR0013489",
+      "BWBR0046044",
+      "BWBR0005070"
+    ],
+    "contexts": [
+      "gemeentelijke-bestuurscontext"
+    ]
+  }
+}
