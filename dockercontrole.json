@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "container": "wetsanalyse",
+  "service_url": "http://localhost:8083",
+  "separate_from_wetsverkenner": true,
+  "readonly_rootfs": true,
+  "mounts": [
+    {
+      "destination": "/data/analyses",
+      "read_only": true
+    },
+    {
+      "destination": "/data/archive",
+      "read_only": true
+    },
+    {
+      "destination": "/data/catalogus.json",
+      "read_only": true
+    },
+    {
+      "destination": "/data/objects",
+      "read_only": true
+    },
+    {
+      "destination": "/data/pool",
+      "read_only": true
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "analyses": 7,
+    "readonly": true,
+    "frontend_available": false
+  },
+  "record_tests": [
+    {
+      "stand": "jeugdwet-2027-01-01",
+      "collection": "elements",
+      "total": 3562,
+      "returned": 1
+    },
+    {
+      "stand": "suwi-2026-07-01",
+      "collection": "concepts",
+      "total": 139,
+      "returned": 1
+    },
+    {
+      "stand": "wlb-begrippen-20261021",
+      "collection": "sources",
+      "total": 351,
+      "returned": 1
+    }
+  ],
+  "frontend_built": false
+}

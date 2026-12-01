@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "onderzoek": "Omvang en herhaling van bestaande JSON",
+  "metingen": [
+    {
+      "file": "Wetsanalyse/Jeugdwet/Beheer/Versiebeheer/Werkstanden/jeugdwet-2027-01-01/Bestanden/Wetsanalyse/Jeugdwet/analyse.json",
+      "original_bytes": 200382170,
+      "compact_bytes": 165989232,
+      "sections": {
+        "schema_version": 5,
+        "analysis_id": 27,
+        "scope": 112731,
+        "sources": 2874939,
+        "elements": 15418437,
+        "relations": 6302522,
+        "claims": 136430407,
+        "coverage": 4290830,
+        "issues": 167941,
+        "lineage": 31792,
+        "reading_models": 359601
+      },
+      "fields": {
+        "claims/reasoning": 30506628,
+        "claims/uncertainty": 24877266,
+        "claims/source_refs": 22521713,
+        "claims/value": 15486487,
+        "elements/properties": 13404457,
+        "claims/field": 6460575,
+        "claims/id": 4712660,
+        "claims/subject_id": 4139743,
+        "claims/status": 3599080,
+        "claims/basis": 2326402,
+        "relations/reasoning": 1535358,
+        "relations/source_refs": 1517124,
+        "relations/properties": 1299846,
+        "claims/alternative": 745234
+      },
+      "string_bytes": 131757069,
+      "duplicate_long_string_bytes": 74413688,
+      "frequent_long_strings": [
+        {
+          "length": 115,
+          "repetitions": 67203,
+          "sample": "De bronstatus blijft onbevestigd; passagecontrole is geen volledige peildatumbevestiging of juridisc"
+        },
+        {
+          "length": 145,
+          "repetitions": 44459,
+          "sample": "Aansluiting op de eigen vastgelegde bronpassage; bronstatus en toekomstige peildatum blijven onbeves"
+        },
+        {
+          "length": 123,
+          "repetitions": 44022,
+          "sample": "Exacte registratie van de eigen begrensde bronreview en traceerbaarheid; methodestatus is geen aanvu"
+        },
+        {
+          "length": 225,
+          "repetitions": 19482,
+          "sample": "Geselecteerde eigen bronversies; bronstatus en toekomstige gelding onbevestigd. Inhoudelijke tekstco"
+        },
+        {
+          "length": 112,
+          "repetitions": 14873,
+          "sample": "Uitsluitend de benoemde eigen passages gelezen; geen negatieve uitspraak over de hele wet of verdere"
+        }
+      ]
+    },
+    {
+      "file": "Wetsanalyse/Wet maatschappelijke ondersteuning 2015/Beheer/Versiebeheer/Werkstanden/wmo-2026-07-01/Bestanden/Wetsanalyse/Wet maatschappelijke ondersteuning 2015/Modellen/archimate/2026-11-20/Exportmapping.json",
+      "original_bytes": 221035164,
+      "compact_bytes": 164117316,
+      "sections": {
+        "profile": 40,
+        "analysis_id": 20,
+        "export_date": 34,
+        "inputs": 1769,
+        "elements": 49032811,
+        "relations": 18001547,
+        "omissions": 1382737,
+        "source_records": 81426371,
+        "model_identity_bindings": 56299,
+        "conceptcoverage": 29233,
+        "presentation_registers": 13946886,
+        "presentation_issues": 242,
+        "views": 239327
+      },
+      "fields": {
+        "elements/variants": 34088734,
+        "relations/variants": 17059187,
+        "elements/properties": 8861165,
+        "elements/source_record": 5132278,
+        "elements/municipal_scope_review": 198967,
+        "elements/source_refs": 189065,
+        "relations/id": 172689,
+        "relations/source": 172689,
+        "relations/target": 172689,
+        "elements/name": 75921,
+        "relations/type": 65882,
+        "relations/name": 65362,
+        "elements/id": 51183,
+        "elements/analysis_refs": 25469
+      },
+      "string_bytes": 128248635,
+      "duplicate_long_string_bytes": 72793321,
+      "frequent_long_strings": [
+        {
+          "length": 164,
+          "repetitions": 32237,
+          "sample": "Beoordeeld in de aangegeven bronleden, inclusief de in deze norm vastgelegde voorwaarden en uitzonde"
+        },
+        {
+          "length": 100,
+          "repetitions": 23469,
+          "sample": "Modelkeuze op bestaande analyse; geen concrete lokale inrichting, realisatie of accordering bewezen."
+        },
+        {
+          "length": 136,
+          "repetitions": 15071,
+          "sample": "Brongebonden duiding van aangeboden gedrag, resultaat en afbakening; wettelijke kwalificatie en anal"
+        },
+        {
+          "length": 162,
+          "repetitions": 11902,
+          "sample": "Methodische registratie van de werkelijk uitgevoerde deelbeoordeling en haar bronverwijzingen; geen "
+        },
+        {
+          "length": 126,
+          "repetitions": 11062,
+          "sample": "Beoogde inhoudelijke modellering; geen bestuurlijke vaststelling, feitelijke implementatie of mensel"
+        }
+      ]
+    }
+  ],
+  "conclusies": [
+    "Bewijscontext en lange standaardteksten worden vele duizenden malen herhaald.",
+    "Exportmappings bevatten opnieuw canonieke bronrecords, eigenschappen en varianten.",
+    "Vergelijkingsbasis.json bevat een afgeleide veldhashindex voor oude vergelijkingen.",
+    "Inspringing vergroot bestanden aanvullend zonder nieuwe inhoud."
+  ],
+  "maatregelen": [
+    "Alleen de zeven expliciet gekozen peildatumstanden.",
+    "Inhoudshashgestuurde opslag van gedeelde waarden en bewijscontext.",
+    "Behoud van alle claim-IDs, onderwerpen, velden, bronrefs en statussen.",
+    "Geen herhaalde export-Invoer, oude revisies, tijdelijke herstelkopieën of native diagramrenders.",
+    "JSON semantisch vergelijken met onafhankelijk gelezen originelen."
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": "3.1",
+  "status": "passed",
+  "verified_at": "2026-12-01T19:36:06.256264+00:00",
+  "stands": [
+    {
+      "stand_id": "inburgeringswet-2026-07-01",
+      "status": "passed",
+      "counts": {
+        "elements": 955,
+        "relations": 2811,
+        "claims": 39821,
+        "sources": 785,
+        "coverage": 281,
+        "issues": 80,
+        "lineage": 1
+      },
+      "concepts": 68,
+      "models": 45,
+      "texts": 4787,
+      "files": 5580,
+      "verified_bytes": 107204321,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 68,
+      "models_all_retained_registers": 45
+    },
+    {
+      "stand_id": "jeugdwet-2027-01-01",
+      "status": "passed",
+      "counts": {
+        "elements": 3562,
+        "relations": 9549,
+        "claims": 179954,
+        "sources": 3378,
+        "coverage": 1230,
+        "issues": 347,
+        "lineage": 36
+      },
+      "concepts": 250,
+      "models": 209,
+      "texts": 7715,
+      "files": 11430,
+      "verified_bytes": 530009984,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 250,
+      "models_all_retained_registers": 209
+    },
+    {
+      "stand_id": "participatiewet-2026-07-01",
+      "status": "passed",
+      "counts": {
+        "elements": 2463,
+        "relations": 8044,
+        "claims": 150571,
+        "sources": 1128,
+        "coverage": 919,
+        "issues": 172,
+        "lineage": 1
+      },
+      "concepts": 286,
+      "models": 198,
+      "texts": 6900,
+      "files": 10563,
+      "verified_bytes": 512030507,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 286,
+      "models_all_retained_registers": 198
+    },
+    {
+      "stand_id": "suwi-2026-07-01",
+      "status": "passed",
+      "counts": {
+        "elements": 1086,
+        "relations": 3729,
+        "claims": 60325,
+        "sources": 1601,
+        "coverage": 455,
+        "issues": 87,
+        "lineage": 1
+      },
+      "concepts": 139,
+      "models": 1,
+      "texts": 3838,
+      "files": 4460,
+      "verified_bytes": 187250804,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 663,
+      "models_all_retained_registers": 1
+    },
+    {
+      "stand_id": "schuldhulpverlening-2026-07-01",
+      "status": "passed",
+      "counts": {
+        "elements": 449,
+        "relations": 1467,
+        "claims": 26934,
+        "sources": 276,
+        "coverage": 152,
+        "issues": 28,
+        "lineage": 1
+      },
+      "concepts": 32,
+      "models": 17,
+      "texts": 3097,
+      "files": 3681,
+      "verified_bytes": 218837511,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 32,
+      "models_all_retained_registers": 17
+    },
+    {
+      "stand_id": "wmo-2026-07-01",
+      "status": "passed",
+      "counts": {
+        "elements": 1410,
+        "relations": 5284,
+        "claims": 71701,
+        "sources": 508,
+        "coverage": 385,
+        "issues": 157,
+        "lineage": 1
+      },
+      "concepts": 115,
+      "models": 53,
+      "texts": 7502,
+      "files": 8430,
+      "verified_bytes": 198657412,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 115,
+      "models_all_retained_registers": 53
+    },
+    {
+      "stand_id": "wlb-begrippen-20261021",
+      "status": "passed",
+      "counts": {
+        "elements": 766,
+        "relations": 1221,
+        "claims": 18173,
+        "sources": 351,
+        "coverage": 164,
+        "issues": 25,
+        "lineage": 1
+      },
+      "concepts": 93,
+      "models": 31,
+      "texts": 1499,
+      "files": 1773,
+      "verified_bytes": 43133298,
+      "existing_source_binding_differences": [],
+      "existing_missing_full_sources": [],
+      "concepts_all_retained_registers": 93,
+      "models_all_retained_registers": 31
+    }
+  ],
+  "original_files_rehashed_unchanged": 45925,
+  "json_files_compared_with_independent_stdlib_parser": 8228,
+  "archive_packs_verified": 20,
+  "registrations_verified": 8,
+  "checks": [
+    "Payload- en objecthashes",
+    "Bron- en notitiebytes herstelbaar; JSON semantisch genormaliseerd",
+    "Exacte canonieke recordwaarden en volgorde",
+    "Begrips-IDs, URI’s en bewijs",
+    "Modelrecords, views en beslissingen",
+    "Notitietekstbehoud",
+    "Standisolatie"
+  ],
+  "limits": [
+    "Geen nieuwe juridische of menselijke review.",
+    "Bestaande lacunes en afwijkingen staan ongewijzigd in migratie-diagnostiek.json.",
+    "Ongeregistreerde externe tijdelijke/herstelmappen zijn geen geselecteerde analysestand."
+  ],
+  "primary_selection_check": {
+    "status": "passed",
+    "rule": "Alleen het eigen Begrippen/begrippen.json en de eigen Modellen/ zijn primaire leeslagen; revisiekopieën blijven uitsluitend bronarchief.",
+    "adjustments": [
+      {
+        "stand_id": "suwi-2026-07-01",
+        "reference_concept_registers": 4,
+        "reference_models": 0
+      }
+    ],
+    "retention": "Alle eerder geverifieerde bronbestanden en poolwaarden zijn ongewijzigd behouden; alleen de primaire selectie en bijbehorende manifest-hashes zijn aangepast."
+  },
+  "final_publication_headers": {
+    "status": "passed",
+    "manifests": [
+      {
+        "stand_id": "inburgeringswet-2026-07-01",
+        "manifest_sha256": "1954e61cd5a69380fb5c22e0dce698a46fbe30b545e064f14bc784600a8eb75d",
+        "reference_date": "2026-07-01"
+      },
+      {
+        "stand_id": "jeugdwet-2027-01-01",
+        "manifest_sha256": "15268e2c5075257fe849688f423db1dba9604f6db006ea115d455c551878839c",
+        "reference_date": "2027-01-01"
+      },
+      {
+        "stand_id": "participatiewet-2026-07-01",
+        "manifest_sha256": "4b35870347566559434969afd3697e9bc7746f1b434860b71e82fddd3de799e3",
+        "reference_date": "2026-07-01"
+      },
+      {
+        "stand_id": "suwi-2026-07-01",
+        "manifest_sha256": "f45a99e4d60614d8c0e2e22ebd13ce688fe50bb6c0412b575218990178279552",
+        "reference_date": "2026-07-01"
+      },
+      {
+        "stand_id": "schuldhulpverlening-2026-07-01",
+        "manifest_sha256": "f5591ca5a774a56e15101b8d31880b257df81f13cf4adb090e7e53b87c075815",
+        "reference_date": "2026-07-01"
+      },
+      {
+        "stand_id": "wmo-2026-07-01",
+        "manifest_sha256": "24599c962842f6ba466ec04d633bc11cfeca83d77afdcc47f05486d8a34d0926",
+        "reference_date": "2026-07-01"
+      },
+      {
+        "stand_id": "wlb-begrippen-20261021",
+        "manifest_sha256": "06e8de5fcff072c2bea8e15d735bcd7844efae8bf3d8a96bdd33281ba243a87a",
+        "reference_date": "2026-01-01"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "3.1",
+  "status": "passed",
+  "analyses": [
+    {
+      "stand_id": "inburgeringswet-2026-07-01",
+      "manifest_sha256": "1954e61cd5a69380fb5c22e0dce698a46fbe30b545e064f14bc784600a8eb75d",
+      "reference_date": "2026-07-01"
+    },
+    {
+      "stand_id": "jeugdwet-2027-01-01",
+      "manifest_sha256": "15268e2c5075257fe849688f423db1dba9604f6db006ea115d455c551878839c",
+      "reference_date": "2027-01-01"
+    },
+    {
+      "stand_id": "participatiewet-2026-07-01",
+      "manifest_sha256": "4b35870347566559434969afd3697e9bc7746f1b434860b71e82fddd3de799e3",
+      "reference_date": "2026-07-01"
+    },
+    {
+      "stand_id": "suwi-2026-07-01",
+      "manifest_sha256": "f45a99e4d60614d8c0e2e22ebd13ce688fe50bb6c0412b575218990178279552",
+      "reference_date": "2026-07-01"
+    },
+    {
+      "stand_id": "schuldhulpverlening-2026-07-01",
+      "manifest_sha256": "f5591ca5a774a56e15101b8d31880b257df81f13cf4adb090e7e53b87c075815",
+      "reference_date": "2026-07-01"
+    },
+    {
+      "stand_id": "wmo-2026-07-01",
+      "manifest_sha256": "24599c962842f6ba466ec04d633bc11cfeca83d77afdcc47f05486d8a34d0926",
+      "reference_date": "2026-07-01"
+    },
+    {
+      "stand_id": "wlb-begrippen-20261021",
+      "manifest_sha256": "06e8de5fcff072c2bea8e15d735bcd7844efae8bf3d8a96bdd33281ba243a87a",
+      "reference_date": "2026-01-01"
+    }
+  ],
+  "counts": {
+    "elements": 10691,
+    "relations": 32105,
+    "claims": 547479,
+    "sources": 8027
+  },
+  "concepts": 983,
+  "models": 554,
+  "original_files_unchanged": 45925,
+  "json_files_compared": 8228,
+  "originals_modified": false,
+  "data_location": "Zelfstandige repository Wetsanalyse, los van Wetsverkenner",
+  "docker_container": "wetsanalyse",
+  "local_url": "http://localhost:8083",
+  "scope": "Eén geselecteerde peildatumstand per wet; geen nieuwe juridische review.",
+  "github_publication": {
+    "status": "pending_authorization",
+    "repository": "arnoudquanjer/Wetsanalyse",
+    "reason": "GitHub integratie weigert contents-write met HTTP 403; toegankelijke installatie is DartClubhouse."
+  },
+  "unit_tests_passed": 50,
+  "data_bytes_excluding_git": 844259869
+}

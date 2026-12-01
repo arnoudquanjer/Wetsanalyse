@@ -1,0 +1,13 @@
+.git
+analyses
+archive
+objects
+pool
+/catalogus.json
+/invoer-inventaris.json
+/behoudscontrole.json
+/migratie-diagnostiek.json
+/json-omvang-onderzoek.json
+/selectie.json
+__pycache__
+*.pyc
