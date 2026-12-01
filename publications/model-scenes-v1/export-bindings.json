@@ -1,0 +1,24 @@
+[
+  {
+    "schema_version": "1.0",
+    "analysis_id": "ANA-wmo-2026-07-01",
+    "version_id": "wmo-2026-07-01",
+    "analysis_sha256": "51a9796e252112b2f4e01ffcf3b44f523c87a6c529f392ceda3a73acf374ff35",
+    "mapping": "Wetsanalyse/Wet maatschappelijke ondersteuning 2015/Beheer/Versiebeheer/Werkstanden/wmo-2026-07-01/Bestanden/Wetsanalyse/Wet maatschappelijke ondersteuning 2015/Modellen/archimate/2026-11-20-121925/Exportmapping.json",
+    "mapping_sha256": "afaf18b90b8f5ca920c5cfbde7fe443e35c6721db4815a0122ae8a2a16a1535f",
+    "exchange": "Wetsanalyse/Wet maatschappelijke ondersteuning 2015/Beheer/Versiebeheer/Werkstanden/wmo-2026-07-01/Bestanden/Wetsanalyse/Wet maatschappelijke ondersteuning 2015/Modellen/archimate/2026-11-20-121925/Wet maatschappelijke ondersteuning 2015.ameff.xml",
+    "exchange_sha256": "83a0633a29b0a4a9854397ff4a25f77cb994a2c540a872c0a5c1445854ec9657",
+    "model_id": "id-0f33b323be3ecdeea7669e1775d6"
+  },
+  {
+    "schema_version": "1.0",
+    "analysis_id": "ANA-suwi-20260701",
+    "version_id": "suwi-2026-07-01",
+    "analysis_sha256": "b4871791dc90699c951effce23f5e82466e4c40ad531d072f3a8589a9f350d90",
+    "model_id": "id-214ff90a218e3bba0da454bf0861",
+    "mapping": "Wetsanalyse/Wet SUWI/Beheer/Versiebeheer/Werkstanden/suwi-2026-07-01/Bestanden/Wetsanalyse/Wet SUWI/Modellen/archimate/2026-11-20-121925/Exportmapping.json",
+    "mapping_sha256": "67800215f83649ca654e8d57e9c4d8bff9ab80a24480793af3112237e6c84730",
+    "exchange": "Wetsanalyse/Wet SUWI/Beheer/Versiebeheer/Werkstanden/suwi-2026-07-01/Bestanden/Wetsanalyse/Wet SUWI/Modellen/archimate/2026-11-20-121925/Wet structuur uitvoeringsorganisatie werk en inkomen.ameff.xml",
+    "exchange_sha256": "6faaab538f2a1e808d9c98bb0bc340836842ad059db868c8400d2151c4d81df7"
+  }
+]

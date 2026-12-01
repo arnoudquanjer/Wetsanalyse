@@ -224,3 +224,11 @@ De scènes bevatten uitsluitend veilige tekenprimitieven en lokale markers.
 Herbouw: `scripts/compile_model_scenes.py --vault PAD --data-root PAD --output PAD`
 met optioneel `--export-bindings PAD` voor bestaande gevalideerde exportbindingen.
 De vault is alleen nodig bij herbouw en wordt niet in Docker gemount.
+
+SUWI: 243 bestaande ArchiMate-exportviews zijn expliciet gepubliceerd voor
+`suwi-2026-07-01`. Het oorspronkelijke model.json en de oude app registreerden
+geen views; de naastliggende zelfstandige export is aan exact dezelfde analysehash
+gebonden. Het bewijs staat in `publications/model-scenes-v1/suwi-import-check.json`.
+Alle 813 nodeposities en 538 verbindingen blijven behouden. Oudere registers met
+afwijkende analysehash zijn niet stilzwijgend opnieuw gekoppeld. Exportbindings
+worden blijvend bewaard in `export-bindings.json` naast de viewindexen.
