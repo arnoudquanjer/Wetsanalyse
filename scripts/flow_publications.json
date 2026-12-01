@@ -263,6 +263,10 @@
           ]
         }
       ]
+    },
+    "dependency_revalidation": {
+      "path": "publications/suwi-2026-07-01/dependency-revalidation.json",
+      "sha256": "5239b7f4d27ac06064eb037e24f66d3082fdb620c447fab24c5d2981f88de2a0"
     }
   }
 }
