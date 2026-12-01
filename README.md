@@ -80,3 +80,26 @@ docker compose up -d --build
 De JSON-service staat op `http://localhost:8083`: `/health`, `/api/analyses` en
 `/api/analyses/{stand_id}/{collection}?offset=0&limit=20`. Dit is de afzonderlijke
 gegevensinvoer; er is nog geen vervangende verkennerfrontend gebouwd.
+
+
+## Lees-API voor Wetsverkenner
+
+De aparte Wetsverkenner-container leest via `http://wetsanalyse:8080` op het
+Docker-netwerk `wetsanalyse_default`. Geen analysebestanden worden naar de
+verkennercontainer gekopieerd of daarin gemount.
+
+`GET /api/analyses/{stand_id}/{collection}` accepteert `offset`, `limit` (1–100),
+`q` (inhoud zoeken), `kind`, `id` (exact) en `subject` (expliciet relatie-eindpunt
+of claimonderwerp). Beschikbaar: elements, concepts, relations, claims, sources,
+issues, coverage, lineage, registers, documents, models en manifest. De laatste
+levert metadata in plaats van een pagina. `models?id=...` levert ook bestaande
+elementen, relaties en views van dat model; beslissingen blijven in de JSON-opslag.
+
+Per verzoek worden de manifesthash, vier payloadhashes en standidentiteiten
+gecontroleerd. Contract 3.0 en migratieprofiel 3.1 worden expliciet onderscheiden.
+De poollezer en maximaal zes leescollecties worden in geheugen hergebruikt.
+Herstart de service na een databundelupdate om deze caches te vernieuwen.
+Het eerste inhoudelijke verzoek kan ongeveer een minuut duren; grote
+bewijsclaimzoekopdrachten kunnen langer duren. Dit verandert geen broninhoud.
+
+API-controles: `python3 -B -m unittest discover -s tests -v`.
