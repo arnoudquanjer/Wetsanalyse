@@ -232,3 +232,8 @@ gebonden. Het bewijs staat in `publications/model-scenes-v1/suwi-import-check.js
 Alle 813 nodeposities en 538 verbindingen blijven behouden. Oudere registers met
 afwijkende analysehash zijn niet stilzwijgend opnieuw gekoppeld. Exportbindings
 worden blijvend bewaard in `export-bindings.json` naast de viewindexen.
+
+Laadvoortgang: `GET /api/analyses/{stand_id}/load-progress` levert stand, revisie,
+percentage en laadfase. De route start geen taak en wacht niet op de graaflock.
+De voortgang volgt gecontroleerde indexdelen (0–50%) en afgeronde laadfasen
+(50–100%); deze weging is geen schatting van verstreken of resterende tijd.
