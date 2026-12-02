@@ -6,6 +6,8 @@ services:
     ports:
       - "127.0.0.1:8083:8080"
     volumes:
+      - ./registry:/data/registry:ro
+      - ./blobs:/data/blobs:ro
       - ./publications:/data/publications:ro
       - ./analyses:/data/analyses:ro
       - ./archive:/data/archive:ro

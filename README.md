@@ -64,7 +64,7 @@ python3 -B scripts/verify_migration.py /absoluut/pad/naar/nieuw --source-vault /
 ```
 
 Gemigreerde gegevens gebruiken het expliciete profiel 3.1 `legacy-preserving-v1`,
-met status draft. Nieuwe analyses gebruiken native contract 3.0. Bestaande
+met status draft. Nieuwe analyses gebruiken native contract 4.0; bestaande 3.0-bundels blijven leesbaar. Bestaande
 premissen, bewijsregels of accordering worden tijdens import niet verzonnen.
 
 ## Eigen lokale gegevensservice
@@ -79,7 +79,7 @@ docker compose up -d --build
 
 De JSON-service staat op `http://localhost:8083`: `/health`, `/api/analyses` en
 `/api/analyses/{stand_id}/{collection}?offset=0&limit=20`. Dit is de afzonderlijke
-gegevensinvoer; er is nog geen vervangende verkennerfrontend gebouwd.
+gegevensinvoer; de aparte Wetsverkenner-applicatie leest deze service.
 
 
 ## Lees-API voor Wetsverkenner
@@ -96,7 +96,7 @@ levert metadata in plaats van een pagina. `models?id=...` levert ook bestaande
 elementen, relaties en views van dat model; beslissingen blijven in de JSON-opslag.
 
 Per verzoek worden de manifesthash, vier payloadhashes en standidentiteiten
-gecontroleerd. Contract 3.0 en migratieprofiel 3.1 worden expliciet onderscheiden.
+gecontroleerd. Native 4.0, het eerdere 3.0 en migratieprofiel 3.1 worden expliciet onderscheiden.
 De poollezer en maximaal zes leescollecties worden in geheugen hergebruikt.
 Herstart de service na een databundelupdate om deze caches te vernieuwen.
 Het eerste inhoudelijke verzoek kan ongeveer een minuut duren; grote
@@ -237,3 +237,33 @@ Laadvoortgang: `GET /api/analyses/{stand_id}/load-progress` levert stand, revisi
 percentage en laadfase. De route start geen taak en wacht niet op de graaflock.
 De voortgang volgt gecontroleerde indexdelen (0–50%) en afgeronde laadfasen
 (50–100%); deze weging is geen schatting van verstreken of resterende tijd.
+
+
+## Nieuwe analyses en revisies (4.0)
+
+[CONTRACT4.md](contracts/CONTRACT4.md) beschrijft de vaste beheerroute en alle opdrachten.
+De zelfstandige JSON-skills staan in de naastliggende Wetsverkenner-repository.
+Oude analyses worden niet automatisch gemigreerd. Nieuwe bundels gebruiken zelfstandige
+ArchiMate/BPMN-modelidentiteiten, eigen modelbeslissingen en expliciete canonieke mappings.
+
+```sh
+python3 -B scripts/extract_sources.py --metadata /pad/intake.json --output /nieuw/conceptpad
+# Na inhoudelijke analyse en review: nieuw manifest sealen en bundel valideren.
+python3 -B scripts/register_bundle.py register . /pad/naar/afgeronde-bundel
+python3 -B scripts/register_bundle.py list .
+python3 -B scripts/register_bundle.py verify .
+```
+
+Registratie schrijft onveranderbare `analyses/native4-*`-revisies, een atomisch
+`registry/catalogus.json` en gedeelde originele bronbytes in `blobs/sources/`.
+Gelijke bronbytes worden één keer opgeslagen; bronmetadata en juridische claims
+worden niet samengevoegd. Volgende revisie: expliciet `--select-revision`.
+`select` wisselt naar een bewaarde revisie; `export` maakt een portable JSON-bundel.
+Bewaar register, nieuwe revisies en bronblobs samen in Git. Er is geen automatisch wissen.
+
+De nieuwe register- en blobmappen hebben eigen readonly Docker-directorymounts.
+Registratie maakt een revisie zichtbaar zonder nieuwe image; de service controleert
+hashes en gebruikt revisiegebonden caches. De legacy-rootcatalogus, pool en analyses
+blijven intact. De verkenner-image bevat deze gegevens niet; de vault blijft buiten Docker.
+Bronintake bevestigt nooit zelfstandig juridische geldigheid. Technische controle
+is geen juridische volledigheids- of actualiteitsverklaring.
