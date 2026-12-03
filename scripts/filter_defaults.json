@@ -1,13 +1,7 @@
 {
   "ANA-Inburgeringswet@inburgeringswet-2026-07-01": {
-    "instruments": [
-      "WI2021",
-      "BI2021",
-      "RI2021"
-    ],
-    "contexts": [
-      "ORGCTX-GEMEENTELIJK"
-    ]
+    "instruments": "all",
+    "contexts": "all"
   },
   "ANA-jw-nieuw-20e4f75a4233@jeugdwet-2027-01-01": {
     "instruments": [
