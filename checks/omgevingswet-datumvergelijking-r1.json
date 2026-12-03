@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "target": {
+    "analysis_id": "ANA-omgevingswet-gemeente",
+    "counts": {
+      "claims": 19889,
+      "coverage": 2057,
+      "elements": 1395,
+      "issues": 625,
+      "lineage": 5,
+      "models": 46,
+      "relations": 1188,
+      "sources": 2113
+    },
+    "input_manifest_sha256": "d509f63b48e309c34a14f8fa21f3ae4172b34d3d995f31e18632da2109bf97e2",
+    "kind": "native",
+    "path": "analyses/native4-adc85d15bc9531a3499fe1c03e68c4e651fb0fa8de79a159b511cf5d8ee3401e/manifest.json",
+    "reference_date": "2027-01-01",
+    "revision": "r2",
+    "schema_version": "4.0",
+    "sha256": "07a7efc9fb05a685dca33795446e85c2c23f3327171ab863d39aa6ff4a3e02ff",
+    "stand_id": "omgevingswet-2027-01-01",
+    "title": "Omgevingswet — gemeentelijke analyse — concept op bronstand 3 december 2026"
+  },
+  "assessment": {
+    "analysis_id": "ANA-omgevingswet-datumvergelijking",
+    "stand_id": "omgevingswet-wijzigingen-2027-01-01",
+    "revision": "r1-20261203",
+    "sha256": "4ab26d88f39d61922da1f04fb1ad8ee27539ca3c23e4e467a576a35ba3985abf"
+  },
+  "counts": {
+    "confirmed": 6,
+    "conditional": 5,
+    "proposals": 22,
+    "not_new": 3,
+    "coverage": 1
+  },
+  "source_passages": 128,
+  "original_issues_unchanged": 625,
+  "tests_passed": 261,
+  "browser_review": "passed: comparison dates, all five categories, topic search and expanded source quotations verified",
+  "api_ports_verified": [
+    8083,
+    8082
+  ],
+  "original_payload_hashes_unchanged": {
+    "analyse.json": "39ff547ec164c44fb5bf50067c69df7c99097d37f64b1d2efd5413723bdb00c8",
+    "bronnen.json": "29c1fd0244bba67b106ddaf0622a4f15d7e660b388dd9ec771d8092830324ba2",
+    "documenten.json": "a62e00ca893e58baa9ff83bd7c132f8de5be7e1c13776bf371d3ce0ee0d91997",
+    "modellen.json": "70c1fe81c26168b6e9a5c6d47726738c5ecada99b41228761ef3b8e80a5c2787"
+  }
+}

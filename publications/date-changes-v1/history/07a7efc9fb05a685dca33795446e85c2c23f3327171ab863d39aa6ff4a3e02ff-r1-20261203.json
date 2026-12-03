@@ -1,0 +1,10 @@
+{
+  "profile": "date-change-binding-v1",
+  "target_manifest_sha256": "07a7efc9fb05a685dca33795446e85c2c23f3327171ab863d39aa6ff4a3e02ff",
+  "assessment": {
+    "analysis_id": "ANA-omgevingswet-datumvergelijking",
+    "stand_id": "omgevingswet-wijzigingen-2027-01-01",
+    "revision": "r1-20261203",
+    "sha256": "4ab26d88f39d61922da1f04fb1ad8ee27539ca3c23e4e467a576a35ba3985abf"
+  }
+}

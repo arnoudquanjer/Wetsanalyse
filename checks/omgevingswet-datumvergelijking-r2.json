@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "comparison_revision": {
+    "path": "analyses/native4-fed9f95d5fa51da0ebf84340587e2a7ede8090ecfa4ccb16a3d6b02173487556/manifest.json",
+    "sha256": "22519d7ae65347a403703bd4ca225956fafe29836fc4625cad91211d3f99ad6d",
+    "schema_version": "4.0",
+    "analysis_id": "ANA-omgevingswet-datumvergelijking",
+    "stand_id": "omgevingswet-wijzigingen-2027-01-01",
+    "revision": "r2-20261203",
+    "title": "Omgevingswet — wijzigingen per 1 januari 2027 — concept",
+    "reference_date": "2027-01-01",
+    "kind": "native",
+    "counts": {
+      "elements": 38,
+      "relations": 0,
+      "claims": 114,
+      "coverage": 125,
+      "issues": 28,
+      "lineage": 2,
+      "sources": 132,
+      "models": 0
+    },
+    "input_manifest_sha256": "b41247e1675d4966ae79fda35689af234b4cb8cb90583be9afb711741b0f1194"
+  },
+  "target_manifest_sha256": "07a7efc9fb05a685dca33795446e85c2c23f3327171ab863d39aa6ff4a3e02ff",
+  "changed_assessments": 5,
+  "unchanged_other_assessments": 33,
+  "literal_passages_checked": 132,
+  "open_comparison_issues": 28,
+  "result": "All five remain conditional; precise missing entry and implementation sources recorded.",
+  "original_comparison_preserved": {
+    "analysis_id": "ANA-omgevingswet-datumvergelijking",
+    "counts": {
+      "claims": 114,
+      "coverage": 121,
+      "elements": 38,
+      "issues": 28,
+      "lineage": 1,
+      "models": 0,
+      "relations": 0,
+      "sources": 128
+    },
+    "input_manifest_sha256": "d9b92d99b04819f6d52df95616d6a5215ae58d0743f60bfc1e5c37f7f6d8fe0c",
+    "kind": "native",
+    "path": "analyses/native4-3708502f5c6c0e82cc74d7d8c40bae3e02a5923cb423569c776f38770ae2de5f/manifest.json",
+    "reference_date": "2027-01-01",
+    "revision": "r1-20261203",
+    "schema_version": "4.0",
+    "sha256": "4ab26d88f39d61922da1f04fb1ad8ee27539ca3c23e4e467a576a35ba3985abf",
+    "stand_id": "omgevingswet-wijzigingen-2027-01-01",
+    "title": "Omgevingswet — wijzigingen per 1 januari 2027 — concept"
+  },
+  "previous_binding_preserved": "../Wetsanalyse/publications/date-changes-v1/history/07a7efc9fb05a685dca33795446e85c2c23f3327171ab863d39aa6ff4a3e02ff-r1-20261203.json",
+  "browser_review": "passed: r2-20261203 and concrete missing sources visible for all five conditional subjects",
+  "limits": "Source snapshot 3 December 2026; no complete future law consolidation; not found does not mean nonexistent; no human review.",
+  "api_ports_verified": [
+    8083,
+    8082
+  ],
+  "original_payload_hashes_unchanged": true,
+  "original_open_issues_unchanged": 625
+}
